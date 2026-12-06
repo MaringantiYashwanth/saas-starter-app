@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: SpringBootStarterProject
+  jpa:
+    hibernate:
+      ddl-auto: validate #Flyway owns the schema; Hibernate only checks it
+    open-in-view: false
+  flyway:
+    enabled: true # here schema is controlled only by migrations
+    locations: classpath:db/migration
+
+server:
+  port: 8080
